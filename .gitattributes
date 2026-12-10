@@ -1,0 +1,7 @@
+# sh scripts break with CRLF, so keep LF on Windows checkouts
+*.sh text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
