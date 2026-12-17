@@ -83,6 +83,15 @@ mod는 `hc`를 실행하고, `~/.claude/projects`의 서브에이전트 정보�
 - macOS에서 만들고 시험했습니다. Windows 대응은 되어 있지만 실제 PC에서는 아직 시험하지 않았습니다.
 - WSL 안에서 실행한 Claude Code는 패널에서 지원하지 않습니다.
 
+## 유료판 Agent PrismDeck
+
+이 버전은 무료이고 앞으로도 MIT 라이선스입니다. [Agent PrismDeck](https://agent-prismdeck.pages.dev)(9달러, 한 번 결제)에는 다음이 더 있습니다.
+
+- 에이전트별 지시, 답변, 명령, 결과를 실시간으로 보기
+- 최대 4개를 위아래나 좌우로 나눠 보기
+- Claude Code 팀원도 패널에 표시
+- 팀원과 서브에이전트를 하나씩 또는 한꺼번에 종료
+
 ## 개발
 
 `mods/agent-prism/`을 고친 뒤 `sh scripts/sync.sh`로 스킬에 복사합니다.

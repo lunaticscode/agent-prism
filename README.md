@@ -83,6 +83,15 @@ To update: `git pull`, copy the skill again, then run `install-prism.sh update` 
 - Built and tested on macOS. Windows support is written but not yet tested on a real PC.
 - Claude Code inside WSL is not supported by the panel.
 
+## Agent PrismDeck, the paid version
+
+This version is free and stays MIT licensed. [Agent PrismDeck](https://agent-prismdeck.pages.dev) ($9, once) adds:
+
+- each agent's instructions, replies, commands and results, live
+- up to 4 agents at once, stacked or side by side
+- Claude Code teammates in the panel
+- ending teammates and subagents, one at a time or all together
+
 ## Develop
 
 Edit `mods/agent-prism/`, then run `sh scripts/sync.sh` to copy it into the skill.
