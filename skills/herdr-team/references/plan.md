@@ -26,7 +26,7 @@ Contents: 1 Kind · 2 Model · 3 Plan table · 4 Why split · 5 Brief template �
   This goes straight into the "Reasons" table in section 6.
   - Bad: "It is a build task, so a team agent."
   - Good: "Length: edits 6 files in `src/api/`, 30+ minutes with tests / stepping in: the auth method needs a decision midway
-    → team agent. A subagent shows nothing until it ends, so there is no way to check midway."
+    → team agent. A subagent can be read and stopped in `/tasks`, but it ends with this session and returns only a summary."
 
 ## 2. Model (to save tokens)
 
@@ -115,7 +115,7 @@ A subagent has no context beyond this brief. Put in every fact it needs.
 **2. Kind per part**
 | Part | Kind | Why this kind (section 1 criterion + fact of this task) | Why not the other |
 |---|---|---|---|
-| Build the API | Team agent | Length: edits 6 files, 30+ minutes / stepping in: needs a design check midway | a subagent cannot be steered and only returns a result |
+| Build the API | Team agent | Length: edits 6 files, 30+ minutes / stepping in: needs a design check midway | a subagent ends with the main session and returns only a summary |
 
 **3. Models**: one line per part (section 2)
 **4. Cost and risk**: how many agents of which kind, the cost level (a team agent is a new Claude session, so it costs more to start than a subagent, and grows as it rereads context; compare `/usage` before and after for exact numbers), and risks to watch.

@@ -1,6 +1,6 @@
 # Agent Prism
 
-에이전트마다 지금 무엇을 하는지 보여 주는 [Herdr](https://herdr.dev) mod와, 일을 여러 에이전트에게 나눠 맡기는 Claude Code 스킬 **herdr-team**입니다.
+일을 여러 에이전트에게 나눠 맡기는 Claude Code 스킬 **herdr-team**과, 이 스킬이 시작한 에이전트의 상태를 보여 주는 [Herdr](https://herdr.dev) mod입니다.
 
 ![Agent Prism](preview.png)
 

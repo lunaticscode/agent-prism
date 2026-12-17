@@ -1,6 +1,6 @@
 # Agent Prism
 
-A [Herdr](https://herdr.dev) mod that shows what each of your agents is doing, and a Claude Code skill, **herdr-team**, that splits work across them.
+A [Herdr](https://herdr.dev) mod that shows the status of the agents started by **herdr-team**, a Claude Code skill that splits work across them.
 
 ![Agent Prism](preview.png)
 
