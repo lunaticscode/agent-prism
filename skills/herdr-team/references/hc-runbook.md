@@ -36,8 +36,8 @@ hc run --bg --json --name review-sec --cwd "<cwd>" --label team="$RUN_ID" \
 - If a template carries permission options, check that they match `PERM`; tell the user if not.
 - If a template fits, start it with `hc run --bg --name <name> --cwd <cwd> <template> "$(cat brief)"`.
   Only then does the JSON have `first_message.sent`. If it is `false`, **do not send again**;
-  look at the screen with `hc read <name> --lines 40`. For a trust dialog, answer it (for example `hc keys <name> down enter`), then
-  `hc send <name> "$(cat brief)"`.
+  look at the screen with `hc read <name> --lines 40`. For a folder trust dialog, let the user answer it as in "Folder trust" under `blocked` below,
+  and once they have trusted it, `hc send <name> "$(cat brief)"`.
 - After starting, show `hc ls --table`. If an agent stays `idle` or `blocked` instead of `working`,
   find out why with `hc read <name> --lines 40`. A wait on such an agent can end early,
   so when merging, treat a missing result file as unfinished.
@@ -56,6 +56,11 @@ hc run --bg --json --name review-sec --cwd "<cwd>" --label team="$RUN_ID" \
 - If this session has work of its own, do that first.
 - `blocked`: look with `hc read <name> --lines 40` and ask the user what to approve or answer.
   To answer it themselves they can run `hc attach <name>` and leave with Ctrl+\.
+  Run from this conversation with `!`, that fails with "attach needs a terminal", so tell them to use a new Herdr terminal tab.
+  - **Folder trust** (the screen shows "Yes, I trust this folder"): never answer it yourself with `hc keys`. Whether Claude Code may
+    read, edit and run files in that folder is the user's call. Show the folder path and let them answer it with `hc attach <name>`.
+    If they trusted it, check on its screen that the brief has not arrived yet, and send it with `hc send`.
+    If they did not, do not start it in that folder again until they say so.
   If `ask`/`edits` mode keeps stopping on the same kind of approval, suggest `--perm auto` for the next run.
   Never use `hc send --force` to get around a permission decision.
 - `error`: read the screen, find the cause, then send new instructions (`hc send`) or end it.
